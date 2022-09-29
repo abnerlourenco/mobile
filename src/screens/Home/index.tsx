@@ -1,4 +1,4 @@
-import { View, Image } from 'react-native';
+import { View, Image, FlatList } from 'react-native';
 
 import { styles } from './styles';
 
@@ -22,8 +22,20 @@ export function Home() {
         subtitle="Selecione o game que deseja jogar..."
       />
 
-      <GameCard 
-        data={GAMES[0]}
+      {/* FlatList permite renderizar diversos elementos na tela de forma vertical ou horizontal
+      fazendo uma seleção pelo id da lista de dados */}
+
+      <FlatList 
+        data={GAMES}
+        keyExtractor={item => item.id}
+        renderItem={({ item }) => ( 
+          <GameCard 
+            data={item} 
+          /> 
+        )}
+        showsHorizontalScrollIndicator={false}
+        horizontal
+        contentContainerStyle={styles.contentList}
       />
 
     </View>

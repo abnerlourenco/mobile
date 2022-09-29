@@ -4,6 +4,7 @@ import { THEME } from '../../theme';
 export const styles = StyleSheet.create({
   container: {
     width: '100%',
+    paddingVertical: 26,
     paddingHorizontal: 32,
   },
   title: {

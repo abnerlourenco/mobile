@@ -4,11 +4,10 @@ import { THEME } from '../../theme';
 export const styles = StyleSheet.create({
   container: {
     marginRight: 24,
-    padding: 32,
   },
   cover: {
-    width: 240,
-    height: 320,
+    width: 210,
+    height: 280,
     justifyContent: 'flex-end',
     borderRadius: 8,
     overflow: 'hidden',
@@ -19,7 +18,7 @@ export const styles = StyleSheet.create({
     padding: 16,
     justifyContent: 'flex-end',
   },
-  nome: {
+  name: {
     color: THEME.COLORS.TEXT,
     fontSize: THEME.FONT_SIZE.MD,
     fontFamily: THEME.FONT_FAMILY.BOLD,
